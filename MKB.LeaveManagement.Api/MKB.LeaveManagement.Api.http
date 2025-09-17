@@ -1,0 +1,6 @@
+@MKB.LeaveManagement.Api_HostAddress = http://localhost:5289
+
+GET {{MKB.LeaveManagement.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

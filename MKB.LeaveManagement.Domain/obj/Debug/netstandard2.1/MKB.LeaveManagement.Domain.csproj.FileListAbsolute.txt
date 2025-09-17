@@ -1,0 +1,9 @@
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\bin\Debug\netstandard2.1\MKB.LeaveManagement.Domain.deps.json
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\bin\Debug\netstandard2.1\MKB.LeaveManagement.Domain.dll
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\bin\Debug\netstandard2.1\MKB.LeaveManagement.Domain.pdb
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\obj\Debug\netstandard2.1\MKB.LeaveManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\obj\Debug\netstandard2.1\MKB.LeaveManagement.Domain.AssemblyInfoInputs.cache
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\obj\Debug\netstandard2.1\MKB.LeaveManagement.Domain.AssemblyInfo.cs
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\obj\Debug\netstandard2.1\MKB.LeaveManagement.Domain.csproj.CoreCompileInputs.cache
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\obj\Debug\netstandard2.1\MKB.LeaveManagement.Domain.dll
+E:\Apprentissage_des_technologies\Mes_Projets\Applications_Dot_Net\source\repos\MKB.LeaveManagement\MKB.LeaveManagement.Domain\obj\Debug\netstandard2.1\MKB.LeaveManagement.Domain.pdb

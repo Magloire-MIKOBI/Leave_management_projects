@@ -1,0 +1,24 @@
+﻿using FluentValidation;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace MKB.LeaveManagement.Application.DTOs.LeaveType.Validators
+{
+    internal class LeaveTypeCreateDtoValidator : AbstractValidator<ILeaveTypeDto>
+    {
+        public LeaveTypeCreateDtoValidator()
+        {
+            
+            RuleFor(l => l.Name)
+                .NotNull()
+                .WithMessage("Le type de congès est obligatoire !!!")
+                .MaximumLength(100)
+                .WithMessage("Le nombre de caractère ne doit pas dépasser 100");
+
+            RuleFor(l => l.DefaultDays)
+                .NotNull()
+                .WithMessage("Le type de congès est obligatoire !!!");
+        }
+    }
+}
